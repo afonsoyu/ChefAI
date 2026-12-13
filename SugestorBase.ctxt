@@ -1,0 +1,25 @@
+#BlueJ class context
+#Sun Dec 13 15:30:50 BRT 2026
+comment0.target=SugestorBase
+comment1.params=llm
+comment1.target=SugestorBase(LLMClient)
+comment10.params=json
+comment10.target=void validarEstrutura(com.google.gson.JsonObject)
+comment11.params=json
+comment11.target=Receita parsearReceita(com.google.gson.JsonObject)
+comment2.target=java.lang.String getSystemPrompt()
+comment3.params=usuario
+comment3.target=java.util.ArrayList sugerir(Usuario)
+comment4.params=usuario foco
+comment4.target=java.lang.String montarPrompt(Usuario, java.lang.String)
+comment5.params=resposta
+comment5.target=java.lang.String limparResposta(java.lang.String)
+comment6.params=texto
+comment6.target=java.lang.String extrairObjetoJson(java.lang.String)
+comment7.params=json
+comment7.target=java.lang.String tentarFecharJson(java.lang.String)
+comment8.params=resposta
+comment8.target=com.google.gson.JsonObject tentarParsear(java.lang.String)
+comment9.params=resposta
+comment9.target=com.google.gson.JsonObject obterJsonValido(java.lang.String)
+numComments=12

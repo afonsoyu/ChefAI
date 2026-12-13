@@ -1,0 +1,13 @@
+#BlueJ class context
+#Sat Dec 12 01:53:59 BRT 2026
+comment0.target=ConfigLoader
+comment1.target=ConfigLoader()
+comment2.target=void validarConfiguracoes()
+comment3.target=java.lang.String getBaseUrl()
+comment4.target=java.lang.String getApiKey()
+comment5.target=java.lang.String getModel()
+comment6.target=double getTemperature()
+comment7.target=int getMaxTokens()
+comment8.target=int getTimeoutSeconds()
+comment9.target=java.lang.String getEstrategia()
+numComments=10

@@ -1,0 +1,8 @@
+#BlueJ class context
+#Sat Dec 12 15:32:20 BRT 2026
+comment0.target=LLMClient
+comment1.params=baseUrl apiKey model temperature maxTokens timeoutSeconds
+comment1.target=LLMClient(java.lang.String, java.lang.String, java.lang.String, double, int, int)
+comment2.params=systemPrompt userPrompt
+comment2.target=java.lang.String chat(java.lang.String, java.lang.String)
+numComments=3

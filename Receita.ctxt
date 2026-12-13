@@ -1,0 +1,14 @@
+#BlueJ class context
+#Fri Dec 11 19:59:34 BRT 2026
+comment0.target=Receita
+comment1.params=nome tempoPreparo
+comment1.target=Receita(java.lang.String, int)
+comment2.target=java.lang.String getNome()
+comment3.target=java.util.ArrayList getIngredientes()
+comment4.target=java.util.ArrayList getModoPreparo()
+comment5.target=int getTempoPreparo()
+comment6.params=ingrediente
+comment6.target=void addIngrediente(Ingrediente)
+comment7.params=etapa
+comment7.target=void addEtapa(java.lang.String)
+numComments=8

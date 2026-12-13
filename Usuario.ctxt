@@ -1,0 +1,15 @@
+#BlueJ class context
+#Fri Dec 11 19:59:34 BRT 2026
+comment0.target=Usuario
+comment1.params=tipoRefeicao
+comment1.target=Usuario(java.lang.String)
+comment2.target=java.util.ArrayList getIngredientesDisponiveis()
+comment3.target=java.util.ArrayList getRestricoesAlimentares()
+comment4.target=java.lang.String getTipoRefeicao()
+comment5.params=ingrediente
+comment5.target=void addIngrediente(Ingrediente)
+comment6.params=restricao
+comment6.target=void addRestricao(java.lang.String)
+comment7.params=tipo
+comment7.target=void setTipoRefeicao(java.lang.String)
+numComments=8

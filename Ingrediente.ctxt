@@ -1,0 +1,10 @@
+#BlueJ class context
+#Fri Dec 11 19:59:25 BRT 2026
+comment0.target=Ingrediente
+comment1.params=nome quantidade medida
+comment1.target=Ingrediente(java.lang.String, double, java.lang.String)
+comment1.text=\r\n Construtor para objetos da classe Ingrediente\r\n
+comment2.target=double getQuantidade()
+comment3.target=java.lang.String getNome()
+comment4.target=java.lang.String getMedida()
+numComments=5

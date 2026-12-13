@@ -1,0 +1,7 @@
+#BlueJ class context
+#Sun Dec 13 17:26:14 BRT 2026
+comment0.target=SugestorSaudavel
+comment1.params=llm
+comment1.target=SugestorSaudavel(LLMClient)
+comment2.target=java.lang.String getSystemPrompt()
+numComments=3
