@@ -6,7 +6,7 @@
 | `llm.apiKey` | `chave-local` | Chave utilizada na comunicação com o servidor local. |
 | `llm.model` | `qwen2.5-7b-instruct` | Identificador do modelo carregado no servidor. |
 | `llm.temperature` | `0.3` | Favorece respostas mais consistentes e previsíveis. |
-| `llm.maxTokens` | `400` | Limita o tamanho da resposta, considerando uma receita por chamada. |
+| `llm.maxTokens` | `2000` | Limita o tamanho da resposta, considerando uma receita por chamada. |
 | `llm.timeoutSeconds` | `300` | Permite até cinco minutos para geração em máquinas com recursos limitados. |
 | `llm.estrategia` | `uma` | Define a geração de uma receita por chamada. |
 
